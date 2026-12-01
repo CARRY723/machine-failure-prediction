@@ -1,0 +1,15 @@
+{
+  "selected_model": "4_hidden",
+  "hidden_sizes": [
+    64,
+    32,
+    16,
+    8
+  ],
+  "seed": 42,
+  "failure_multiplier": 3,
+  "checkpoint": "models\\best_model_smote_seed42.pth",
+  "scaler": "models\\scaler_smote_seed42.joblib",
+  "selection_rule": "highest validation F1; smaller network wins a tie",
+  "test_evaluations_after_selection": 1
+}

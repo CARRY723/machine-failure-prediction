@@ -1,0 +1,2 @@
+﻿selected_model,hidden_sizes,selection_metric,best_epoch,best_validation_f1,test_accuracy,test_precision,test_recall,test_f1,tn,fp,fn,tp,training_failure_multiplier,original_training_normal,original_training_failure,smote_training_normal,smote_training_failure,validation_normal,validation_failure,test_normal,test_failure
+4_hidden,64-32-16-8,validation_f1,41,0.6915887850467289,0.9795,0.6901408450704225,0.7205882352941176,0.7050359712230215,1910,22,19,49,3,6183,217,6183,651,1546,54,1932,68
